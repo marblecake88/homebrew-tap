@@ -1,6 +1,6 @@
 cask "claude-limits-gachi-soundboard" do
-  version "1.9.7"
-  sha256 "d271a77d72205ead4a6ef16a2add874312abc8e143a582a455e477dc62c6f2c8"
+  version "1.10"
+  sha256 "dc32f97aec7f4143501e5ebd0e3f226d883440b3cb91fc81bde0ee1bc79875e9"
 
   url "https://github.com/marblecake88/claude-limits-gachi-soundboard/releases/download/v#{version}/LimitNotifier.zip"
   name "Claude Limits Gachi Soundboard"
